@@ -1,0 +1,5 @@
+admin_portal.db
+venv/
+__pycache__/
+*.pyc
+.env
